@@ -12,7 +12,7 @@ As of November 2026, the verified Forex Funds Flow discount code is PFD — 10% 
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-06-12
-- Trustpilot: [3.5/5 (259 reviews)](https://www.trustpilot.com/review/forexfundsflow.com)
+- Trustpilot: [3.5/5 (258 reviews)](https://www.trustpilot.com/review/forexfundsflow.com)
 - GitHub repository: [Forex Funds Flow Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/forex-funds-flow-deals)
 - Activate: [Activate Forex Funds Flow Discount Code](https://propfirmdiscount.com/go/forexfundsflow)
 - Firm page: [Forex Funds Flow Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/forex-funds-flow/)

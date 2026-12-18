@@ -2,9 +2,7 @@
 
 As of December 2026, the verified Forex Funds Flow discount code is PFD — 10% OFF, which can be applied on the checkout page anytime. The newest is "15% Off All Evaluation Programs".
 
-> Forex Funds Flow is a modern proprietary trading firm committed to empowering traders worldwide. We provide access to trading capital through a variety of funding programs including our 1-Step Challenge, 2-Step Evaluation, and Instant Funding options with account sizes available up to $100,000.
-> Our mission is to discover and support skilled traders by offering a clear path to capital, backed by a fair and transparent process. Whether you're looking for a fast-track opportunity or a structured evaluation, Forex Funds Flow has a program to suit your trading style.
-> With advanced account analytics, educational resources, and dedicated trader support, we're here to guide you every step of the way toward achieving consistency, growth, and long-term success as a funded trader.
+> Forex Funds Flow brings four distinct Forex/CFD routes into one profile, with company information, contact details and trader reviews beside the fee table. Instant Boost and Instant Static accounts sit alongside 1 Step and 2 Step Challenges, and regular fees by account size can be read against drawdown, consistency, profit split and payout rules for each structure. Any deal history sits on the separate Forex Funds Flow deals page.
 >
 > — Forex Funds Flow, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/forexfundsflow.com)
 
